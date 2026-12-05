@@ -1,0 +1,35 @@
+apply plugin: 'com.android.library'
+
+dependencies {
+    implementation fileTree(dir: 'bin', include: ['*.jar'])
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'com.google.mediapipe:tasks-vision:0.10.26'
+}
+
+android {
+    namespace "com.pcbuilder.mediapipe"
+    compileSdk (project.hasProperty("unity.compileSdkVersion") ? project.property("unity.compileSdkVersion").toString().toInteger() : 36)
+    buildToolsVersion (project.hasProperty("unity.buildToolsVersion") ? project.property("unity.buildToolsVersion").toString() : "36.0.0")
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        minSdk (project.hasProperty("unity.minSdkVersion") ? project.property("unity.minSdkVersion").toString().toInteger() : 26)
+        targetSdk (project.hasProperty("unity.targetSdkVersion") ? project.property("unity.targetSdkVersion").toString().toInteger() : 36)
+    }
+
+    lint {
+        abortOnError false
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['src/main/java']
+            assets.srcDirs = ['src/main/assets']
+        }
+    }
+}

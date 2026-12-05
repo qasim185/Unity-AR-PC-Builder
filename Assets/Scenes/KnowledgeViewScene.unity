@@ -1,0 +1,2115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+OcclusionCullingSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_OcclusionBakeSettings:
+    smallestOccluder: 5
+    smallestHole: 0.25
+    backfaceThreshold: 100
+  m_SceneGUID: 00000000000000000000000000000000
+  m_OcclusionCullingData: {fileID: 0}
+--- !u!104 &2
+RenderSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 10
+  m_Fog: 0
+  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogMode: 3
+  m_FogDensity: 0.01
+  m_LinearFogStart: 0
+  m_LinearFogEnd: 300
+  m_AmbientSkyColor: {r: 0.68, g: 0.75, b: 0.86, a: 1}
+  m_AmbientEquatorColor: {r: 0.5, g: 0.55, b: 0.64, a: 1}
+  m_AmbientGroundColor: {r: 0.32, g: 0.35, b: 0.4, a: 1}
+  m_AmbientIntensity: 1.2
+  m_AmbientMode: 1
+  m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
+  m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
+  m_HaloStrength: 0.5
+  m_FlareStrength: 1
+  m_FlareFadeSpeed: 3
+  m_HaloTexture: {fileID: 0}
+  m_SpotCookie: {fileID: 10001, guid: 0000000000000000e000000000000000, type: 0}
+  m_DefaultReflectionMode: 0
+  m_DefaultReflectionResolution: 128
+  m_ReflectionBounces: 1
+  m_ReflectionIntensity: 1
+  m_CustomReflection: {fileID: 0}
+  m_Sun: {fileID: 0}
+  m_UseRadianceAmbientProbe: 0
+--- !u!157 &3
+LightmapSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 13
+  m_BakeOnSceneLoad: 0
+  m_GISettings:
+    serializedVersion: 2
+    m_BounceScale: 1
+    m_IndirectOutputScale: 1
+    m_AlbedoBoost: 1
+    m_EnvironmentLightingMode: 0
+    m_EnableBakedLightmaps: 1
+    m_EnableRealtimeLightmaps: 0
+  m_LightmapEditorSettings:
+    serializedVersion: 12
+    m_Resolution: 2
+    m_BakeResolution: 40
+    m_AtlasSize: 1024
+    m_AO: 0
+    m_AOMaxDistance: 1
+    m_CompAOExponent: 1
+    m_CompAOExponentDirect: 0
+    m_ExtractAmbientOcclusion: 0
+    m_Padding: 2
+    m_LightmapParameters: {fileID: 0}
+    m_LightmapsBakeMode: 1
+    m_TextureCompression: 1
+    m_ReflectionCompression: 2
+    m_MixedBakeMode: 2
+    m_BakeBackend: 2
+    m_PVRSampling: 1
+    m_PVRDirectSampleCount: 32
+    m_PVRSampleCount: 512
+    m_PVRBounces: 2
+    m_PVREnvironmentSampleCount: 256
+    m_PVREnvironmentReferencePointCount: 2048
+    m_PVRFilteringMode: 1
+    m_PVRDenoiserTypeDirect: 2
+    m_PVRDenoiserTypeIndirect: 2
+    m_PVRDenoiserTypeAO: 2
+    m_PVRFilterTypeDirect: 0
+    m_PVRFilterTypeIndirect: 0
+    m_PVRFilterTypeAO: 0
+    m_PVREnvironmentMIS: 1
+    m_PVRCulling: 1
+    m_PVRFilteringGaussRadiusDirect: 1
+    m_PVRFilteringGaussRadiusIndirect: 1
+    m_PVRFilteringGaussRadiusAO: 1
+    m_PVRFilteringAtrousPositionSigmaDirect: 0.5
+    m_PVRFilteringAtrousPositionSigmaIndirect: 2
+    m_PVRFilteringAtrousPositionSigmaAO: 1
+    m_ExportTrainingData: 0
+    m_TrainingDataDestination: TrainingData
+    m_LightProbeSampleCountMultiplier: 4
+  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
+  m_LightingSettings: {fileID: 0}
+--- !u!196 &4
+NavMeshSettings:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_BuildSettings:
+    serializedVersion: 3
+    agentTypeID: 0
+    agentRadius: 0.5
+    agentHeight: 2
+    agentSlope: 45
+    agentClimb: 0.4
+    ledgeDropHeight: 0
+    maxJumpAcrossDistance: 0
+    minRegionArea: 2
+    manualCellSize: 0
+    cellSize: 0.16666667
+    manualTileSize: 0
+    tileSize: 256
+    buildHeightMesh: 0
+    maxJobWorkers: 0
+    preserveTilesOutsideBounds: 0
+    debug:
+      m_Flags: 0
+  m_NavMeshData: {fileID: 0}
+--- !u!65 &18916921
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429229}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.75161976, y: 0.73856515, z: 0.7778172}
+  m_Center: {x: -0.12305395, y: -0.04697525, z: 0.09165376}
+--- !u!114 &71487564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429230}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Seagate 1TB Hard Disk Drive (HDD)
+  category: Storage
+  whatItDoes: Provides high-capacity non-volatile magnetic or solid-state storage for large media libraries, backups, and installed games.
+  compatibilityInfo: Connects via SATA III data cable to the motherboard and SATA power cable from the PSU; mounts in a 2.5" or 3.5" case drive bay.
+  voiceClip: {fileID: 8300000, guid: b49ffde964727374fbc5466389371205, type: 3}
+--- !u!65 &71487565
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429230}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.19930778, y: 0.03406779, z: 0.14282648}
+  m_Center: {x: 0.015242069, y: 0.0035520715, z: -0.0013527273}
+--- !u!64 &102525475
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429225}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -1950959768452337314, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+--- !u!1 &144219521
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 144219523}
+  - component: {fileID: 144219522}
+  - component: {fileID: 144219524}
+  m_Layer: 0
+  m_Name: Studio_RimLight
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &144219522
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 144219521}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 0.55, g: 0.82, b: 1, a: 1}
+  m_Intensity: 1.05
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &144219523
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 144219521}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.03378267, y: 0.9576622, z: -0.12607862, w: 0.25660485}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &144219524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 144219521}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!1 &180452116
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 180452117}
+  - component: {fileID: 180452119}
+  - component: {fileID: 180452118}
+  m_Layer: 0
+  m_Name: Front_Intake_Fans_Zone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &180452117
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180452116}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -1.2931796, y: 1.84171, z: -0.30934182}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1328429217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &180452118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180452116}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Front Intake Airflow Fans
+  category: Fans
+  whatItDoes: Draws cool ambient air through the front mesh to deliver fresh airflow across the GPU, RAM, and CPU cooler.
+  compatibilityInfo: Matches standard 120mm or 140mm front case mounts; connects to motherboard PWM fan headers and 5V ARGB headers.
+  voiceClip: {fileID: 8300000, guid: 7ed031f3eeb056f43993ce12f22145d1, type: 3}
+--- !u!65 &180452119
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 180452116}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.15322277, y: 2.2337494, z: 0.73373216}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &290543080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: NVIDIA GeForce RTX 3080 (GPU)
+  category: GPU
+  whatItDoes: Renders 3D graphics, shaders, ray-traced lighting, and parallel compute workloads for gaming, 3D modeling, and AI acceleration.
+  compatibilityInfo: Requires a PCIe x16 slot on the motherboard, adequate case length clearance, and a 750W+ PSU with dual 8-pin PCIe power connectors.
+  voiceClip: {fileID: 8300000, guid: ab6214c2d88ad2342bb5a6fb076d0f4f, type: 3}
+--- !u!65 &290543081
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429222}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.15144949, y: 0.051764183, z: 0.35664824}
+  m_Center: {x: -0.011205851, y: 0.0006469972, z: -0.00005224719}
+--- !u!65 &357182447
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429223}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.18891986, y: 0.87282985, z: 0.2857555}
+  m_Center: {x: 0.000033378597, y: -0.00057506555, z: -0.032840367}
+--- !u!114 &401456917
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429223}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: System Memory (RAM Kit)
+  category: RAM
+  whatItDoes: Provides ultra-fast volatile working memory so the CPU can rapidly read and write active applications, OS data, and game assets.
+  compatibilityInfo: Generation (DDR4 vs DDR5) must match motherboard DIMM slots. Install matching sticks in dual-channel slots (typically A2 & B2).
+  voiceClip: {fileID: 8300000, guid: ae6c3c9ce53caec47b9f177fbe59186f, type: 3}
+--- !u!114 &404094242
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429231}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Internal Solid State Drive (SSD) & Storage Bay
+  category: Storage
+  whatItDoes: Houses the internal 2.5-inch Solid State Drive (SSD) for fast OS and application storage alongside clean power and data cable routing.
+  compatibilityInfo: Supports standard 2.5-inch SATA SSDs and ATX 24-pin / PCIe cable routing channels.
+  voiceClip: {fileID: 8300000, guid: 2abdf386aba9b5e469133c4cc47dd3c8, type: 3}
+--- !u!1 &420634679
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 420634680}
+  - component: {fileID: 420634682}
+  - component: {fileID: 420634681}
+  m_Layer: 0
+  m_Name: Rear_Exhaust_Fan_Zone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &420634680
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420634679}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 1.3304833, y: 2.5490565, z: -0.14831896}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1328429217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &420634681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420634679}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Rear Exhaust Airflow Fan
+  category: Fans
+  whatItDoes: Pulls hot air away from the CPU cooler and motherboard VRMs and exhausts it out the rear of the chassis.
+  compatibilityInfo: Matches standard 120mm rear case fan mounts; connects to a 4-pin PWM motherboard fan header.
+  voiceClip: {fileID: 8300000, guid: 59d9017452c22ef4c9e2b03563b24121, type: 3}
+--- !u!65 &420634682
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 420634679}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.1922369, y: 0.92359406, z: 0.8568559}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &424843307
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429218}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: NVIDIA GeForce RTX Graphics Card (GPU)
+  category: GPU
+  whatItDoes: Renders 3D graphics, shaders, ray-traced lighting, and parallel compute workloads for gaming, 3D modeling, and AI acceleration.
+  compatibilityInfo: Requires a PCIe x16 slot on the motherboard, adequate case length clearance, and a 750W+ PSU with dual 8-pin PCIe power connectors.
+  voiceClip: {fileID: 8300000, guid: ab6214c2d88ad2342bb5a6fb076d0f4f, type: 3}
+--- !u!114 &441527637
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429229}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Tower CPU Heatsink / Cooler
+  category: Cooler
+  whatItDoes: Draws heat away from the CPU integrated heat spreader via thermal paste, copper heatpipes, and aluminum fins dissipated by a fan.
+  compatibilityInfo: Requires matching socket mounting brackets (AM4/AM5/LGA1700), sufficient case cooler height clearance, and RAM height clearance.
+  voiceClip: {fileID: 8300000, guid: f62a180c4054bfa4fab195b5b90ab94a, type: 3}
+--- !u!1 &474248426
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 474248429}
+  - component: {fileID: 474248428}
+  - component: {fileID: 474248427}
+  - component: {fileID: 474248430}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!81 &474248427
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474248426}
+  m_Enabled: 1
+--- !u!20 &474248428
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474248426}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.08, g: 0.1, b: 0.14, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.08
+  far clip plane: 80
+  field of view: 60
+  orthographic: 0
+  orthographic size: 5
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 1
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!4 &474248429
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474248426}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &474248430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 474248426}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalCameraData
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
+--- !u!65 &483333530
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429221}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.10371749, y: 0.015533803, z: 0.10368469}
+  m_Center: {x: 0.0000032670791, y: 0.0024464035, z: -0.000011537222}
+--- !u!114 &577834115
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429225}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Front Drive Bay & I/O Module
+  category: Storage
+  whatItDoes: Houses front-mounted storage drives, display telemetry, and front-panel USB/audio I/O cabling inside the upper front bay.
+  compatibilityInfo: Connects via SATA data/power cables and motherboard front-panel USB & audio headers.
+  voiceClip: {fileID: 8300000, guid: 114999a821875e743a1f310f3eabce57, type: 3}
+--- !u!1 &728898349
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 728898350}
+  - component: {fileID: 728898352}
+  - component: {fileID: 728898351}
+  m_Layer: 0
+  m_Name: PSU_750W_Zone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &728898350
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 728898349}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.645021, y: 0.73523605, z: -0.18811625}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1328429217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &728898351
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 728898349}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: 750W Power Supply Unit (PSU)
+  category: PSU
+  whatItDoes: Converts AC wall power into regulated DC rails (12V, 5V, 3.3V) to safely power the motherboard, CPU, GPU, fans, and storage drives.
+  compatibilityInfo: 750W+ ATX power supply recommended for high-end RTX GPUs; includes 24-pin ATX, 8-pin EPS CPU, and dual 8-pin PCIe cables.
+  voiceClip: {fileID: 8300000, guid: 97d9928dd765ddd478b58c32c96b3445, type: 3}
+--- !u!65 &728898352
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 728898349}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.9428571, y: 0.6857143, z: 1.1999999}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &742245078
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 742245080}
+  - component: {fileID: 742245079}
+  - component: {fileID: 742245081}
+  m_Layer: 0
+  m_Name: Directional Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &742245079
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 742245078}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
+  m_Intensity: 2.1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 2
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &742245080
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 742245078}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.03924999, y: 0.9455578, z: -0.29813322, w: -0.12448506}
+  m_LocalPosition: {x: 0, y: 3, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 50, y: -30, z: 0}
+--- !u!114 &742245081
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 742245078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!114 &820914911
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Intel Core i9 Processor (CPU)
+  category: CPU
+  whatItDoes: Executes operating system instructions, game logic, physics calculations, and multi-threaded workloads across high-speed processor cores.
+  compatibilityInfo: Must match the motherboard CPU socket (e.g., LGA 1151 / LGA 1700 / AM4 / AM5) and chipset BIOS support, paired with an adequate CPU cooler.
+  voiceClip: {fileID: 8300000, guid: 4a20d37c2b880454b9c39f3626990a48, type: 3}
+--- !u!65 &820914912
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429228}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.057258245, y: 0.058921095, z: 0.0049924846}
+  m_Center: {x: -0.00033348796, y: 0.00028455255, z: 0.0016903876}
+--- !u!1 &859487078
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 859487081}
+  - component: {fileID: 859487080}
+  - component: {fileID: 859487079}
+  - component: {fileID: 859487082}
+  - component: {fileID: 859487084}
+  m_Layer: 0
+  m_Name: KnowledgeViewController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &859487079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859487078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: caae9c79e9dce5c4ebcfa762935309d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartInspector
+  inspectCamera: {fileID: 0}
+  overviewTarget: {fileID: 0}
+  arModeController: {fileID: 0}
+  calloutLine: {fileID: 0}
+  voiceAssistant: {fileID: 859487084}
+  overviewDistance: 2.4
+  overviewYaw: 200
+  overviewPitch: 14
+  minDistance: 0.55
+  maxDistance: 8
+  orbitSensitivity: 0.22
+  zoomSensitivity: 0.003
+  focusLerpSpeed: 6.5
+  pulseCyanColor: {r: 0, g: 0.941, b: 1, a: 1}
+  pulseElectricBlue: {r: 0.1, g: 0.45, b: 1, a: 1}
+  pulseMinIntensity: 0.35
+  pulseMaxIntensity: 1.15
+  pulseSpeed: 2.6
+--- !u!114 &859487080
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859487078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6319d8e0bb7ff5144acb8009bc584fba, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgeARModeController
+  studioCamera: {fileID: 0}
+  pcRoot: {fileID: 0}
+  arPlacementScale: 0.65
+  minArScale: 0.12
+  maxArScale: 0.85
+--- !u!4 &859487081
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859487078}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &859487082
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859487078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3cf62f81afc85da408c032cd0ccafc00, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.SciFiCalloutLine
+  lineColor: {r: 0, g: 0.941, b: 1, a: 0.92}
+  lineThickness: 2.5
+  diagonalLength: 56
+--- !u!114 &859487084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859487078}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86e477b85afb0c441925dac153b1a826, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.WindowsVoiceAssistant
+  isVoiceEnabled: 1
+  voiceVolume: 0.95
+  fallbackSpeechRate: 1
+--- !u!1 &910420001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 910420002}
+  - component: {fileID: 910420004}
+  - component: {fileID: 910420003}
+  m_Layer: 0
+  m_Name: Internal_M2_SSD_Zone
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &910420002
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 910420001}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.52, y: 2.08, z: -0.77}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1328429217}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &910420003
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 910420001}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Internal M.2 NVMe Solid State Drive (SSD)
+  category: Storage
+  whatItDoes: High-speed solid-state drive mounted directly on the motherboard inside the case for fast OS boot times, game loading, and file transfers.
+  compatibilityInfo: Installs into an M.2 2280 NVMe (M-key) slot on the motherboard using PCIe Gen3/Gen4 x4 lanes.
+  voiceClip: {fileID: 8300000, guid: 2abdf386aba9b5e469133c4cc47dd3c8, type: 3}
+--- !u!65 &910420004
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 910420001}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.42, y: 0.14, z: 0.18}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &966058800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429226}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Samsung 970 EVO 500GB NVMe M.2 SSD
+  category: Storage
+  whatItDoes: High-speed solid-state drive connecting directly over PCIe lanes for near-instant OS boot times, game loading, and file transfers.
+  compatibilityInfo: Requires an M.2 2280 NVMe (M-key) slot on the motherboard supporting PCIe Gen3/Gen4 x4 lanes.
+  voiceClip: {fileID: 8300000, guid: 2abdf386aba9b5e469133c4cc47dd3c8, type: 3}
+--- !u!65 &966058801
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429226}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0013630686, y: 0.021463122, z: 0.07804317}
+  m_Center: {x: -0.000035591416, y: 0.0016134677, z: 0.009648813}
+--- !u!114 &1140581888
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429227}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Motherboard (Mainboard)
+  category: Motherboard
+  whatItDoes: The central circuit board connecting the CPU, RAM, GPU, storage drives, power delivery VRMs, and rear I/O peripherals together.
+  compatibilityInfo: Form factor (ATX / Micro-ATX) must fit the PC case standoffs; CPU socket and DDR4/DDR5 DIMM slots must match your processor and memory.
+  voiceClip: {fileID: 8300000, guid: 810fa3b262892bf40aa726e0d611998d, type: 3}
+--- !u!65 &1178444595
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429231}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.4674234, y: 1.2900985, z: 0.35481068}
+  m_Center: {x: 0.092264794, y: -0.04228818, z: 0.085326664}
+--- !u!114 &1190572546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429224}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: 500W Power Supply Unit (PSU)
+  category: PSU
+  whatItDoes: Converts AC wall power into regulated DC rails (12V, 5V, 3.3V) to safely power the motherboard, CPU, GPU, fans, and storage drives.
+  compatibilityInfo: "Wattage must exceed total system TDP with headroom (20\u201330%). Check ATX/SFX form factor fit and required 24-pin, 8-pin EPS, and PCIe cables."
+  voiceClip: {fileID: 8300000, guid: 8211bcb5bd93ba44497898befb32a6f4, type: 3}
+--- !u!65 &1190572547
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429224}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.15789755, y: 0.089583814, z: 0.16438705}
+  m_Center: {x: -0.0006580054, y: -0.034895957, z: -0.0061808303}
+--- !u!65 &1254367680
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429233}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.15358894, y: 0.15265003, z: 0.02535912}
+  m_Center: {x: 0.00000008940695, y: -0.00000008195639, z: -0.00079895544}
+--- !u!65 &1277410607
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429220}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.1037759, y: 0.015533803, z: 0.10364203}
+  m_Center: {x: -0.000036332753, y: -0.0024465208, z: -0.000009983777}
+--- !u!1001 &1328429216
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2144726333}
+    m_Modifications:
+    - target: {fileID: -8314501766002594611, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_Layer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -2944575201014897631, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -668977839367015346, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -368471218647244694, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -162687125038643643, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 494128737138294415, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_Name
+      value: full pc
+      objectReference: {fileID: 0}
+    - target: {fileID: 1786391350898922852, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2202853109953050310, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_Layer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2663623559637705736, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.30575737
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.08733261
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.07415931
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3731144380273670165, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_Layer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5596553822050222741, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7093101725978574834, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8578820380955403421, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 420634680}
+    - targetCorrespondingSourceObject: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 180452117}
+    - targetCorrespondingSourceObject: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 728898350}
+    - targetCorrespondingSourceObject: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 910420002}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5596553822050222741, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1328429244}
+    - targetCorrespondingSourceObject: {fileID: 5596553822050222741, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1328429243}
+    - targetCorrespondingSourceObject: {fileID: 2202853109953050310, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1328429242}
+    - targetCorrespondingSourceObject: {fileID: 2202853109953050310, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1328429241}
+    - targetCorrespondingSourceObject: {fileID: -981311533348900344, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1477855332}
+    - targetCorrespondingSourceObject: {fileID: -981311533348900344, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1477855337}
+    - targetCorrespondingSourceObject: {fileID: -668977839367015346, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1328429240}
+    - targetCorrespondingSourceObject: {fileID: -668977839367015346, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1328429239}
+    - targetCorrespondingSourceObject: {fileID: 8609842506025928402, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1254367680}
+    - targetCorrespondingSourceObject: {fileID: -8314501766002594611, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1508672562}
+    - targetCorrespondingSourceObject: {fileID: 8593508678859308573, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 404094242}
+    - targetCorrespondingSourceObject: {fileID: 8593508678859308573, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1178444595}
+    - targetCorrespondingSourceObject: {fileID: 2663623559637705736, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 71487565}
+    - targetCorrespondingSourceObject: {fileID: 2663623559637705736, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 71487564}
+    - targetCorrespondingSourceObject: {fileID: -6771698999185292027, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 441527637}
+    - targetCorrespondingSourceObject: {fileID: -6771698999185292027, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 18916921}
+    - targetCorrespondingSourceObject: {fileID: 1786391350898922852, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 820914912}
+    - targetCorrespondingSourceObject: {fileID: 1786391350898922852, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 820914911}
+    - targetCorrespondingSourceObject: {fileID: -5676903574592201601, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1140581888}
+    - targetCorrespondingSourceObject: {fileID: -5676903574592201601, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1699483536}
+    - targetCorrespondingSourceObject: {fileID: -368471218647244694, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 966058801}
+    - targetCorrespondingSourceObject: {fileID: -368471218647244694, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 966058800}
+    - targetCorrespondingSourceObject: {fileID: 7597648678385511584, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 577834115}
+    - targetCorrespondingSourceObject: {fileID: 7597648678385511584, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 102525475}
+    - targetCorrespondingSourceObject: {fileID: -162687125038643643, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1190572547}
+    - targetCorrespondingSourceObject: {fileID: -162687125038643643, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1190572546}
+    - targetCorrespondingSourceObject: {fileID: 5695895029891534561, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 401456917}
+    - targetCorrespondingSourceObject: {fileID: 5695895029891534561, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 357182447}
+    - targetCorrespondingSourceObject: {fileID: 8578820380955403421, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 290543081}
+    - targetCorrespondingSourceObject: {fileID: 8578820380955403421, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 290543080}
+    - targetCorrespondingSourceObject: {fileID: -5767679342465840780, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 483333530}
+    - targetCorrespondingSourceObject: {fileID: -8544004461762920961, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1277410607}
+    - targetCorrespondingSourceObject: {fileID: -2944575201014897631, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1433037334}
+    - targetCorrespondingSourceObject: {fileID: -2944575201014897631, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1433037333}
+    - targetCorrespondingSourceObject: {fileID: -1792130069151677184, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 424843307}
+    - targetCorrespondingSourceObject: {fileID: -1792130069151677184, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1447092169}
+  m_SourcePrefab: {fileID: 786681687155917683, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+--- !u!4 &1328429217 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3148258400129635826, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429218 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -1792130069151677184, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429219 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -2944575201014897631, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429220 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8544004461762920961, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429221 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5767679342465840780, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429222 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8578820380955403421, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429223 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5695895029891534561, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429224 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -162687125038643643, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429225 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7597648678385511584, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429226 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -368471218647244694, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429227 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -5676903574592201601, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429228 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1786391350898922852, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429229 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -6771698999185292027, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429230 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2663623559637705736, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429231 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8593508678859308573, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429232 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -8314501766002594611, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429233 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8609842506025928402, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429234 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -668977839367015346, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429235 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: -981311533348900344, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429236 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2202853109953050310, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &1328429238 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5596553822050222741, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+  m_PrefabInstance: {fileID: 1328429216}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1328429239
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429234}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: 120mm ARGB Case Fan
+  category: Fans
+  whatItDoes: Pulls cool ambient air through the front intake and exhausts warm air from the rear/top to keep CPU and GPU temperatures low.
+  compatibilityInfo: Matches standard 120mm or 140mm case fan mounts; connects to motherboard 4-pin PWM fan headers and 5V 3-pin ARGB headers.
+  voiceClip: {fileID: 8300000, guid: 7ed031f3eeb056f43993ce12f22145d1, type: 3}
+--- !u!65 &1328429240
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429234}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.12281285, y: 0.124086484, z: 0.03539252}
+  m_Center: {x: -0.000040829178, y: -0.00038808578, z: -0.0043542082}
+--- !u!114 &1328429241
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429236}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: PC Mid-Tower Chassis (Case)
+  category: Chassis
+  whatItDoes: Houses, protects, and structurally mounts all internal PC components while channeling front-to-back cooling airflow.
+  compatibilityInfo: Verify motherboard form-factor support (ATX/mATX/ITX), maximum GPU length, CPU cooler height, and PSU shroud clearance.
+  voiceClip: {fileID: 0}
+--- !u!64 &1328429242
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429236}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -756434993390804596, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+--- !u!114 &1328429243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429238}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Kingston HyperX FURY DDR4 RAM
+  category: RAM
+  whatItDoes: Provides ultra-fast volatile working memory so the CPU can rapidly read and write active applications, OS data, and game assets.
+  compatibilityInfo: Generation (DDR4 vs DDR5) must match motherboard DIMM slots. Install matching sticks in dual-channel slots (typically A2 & B2).
+  voiceClip: {fileID: 8300000, guid: d347563bdc7ae1740bd4a5e428a85441, type: 3}
+--- !u!65 &1328429244
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429238}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.043826934, y: 0.14452831, z: 0.0056952643}
+  m_Center: {x: 0.0025519428, y: 0.0058206315, z: 0.000020856967}
+--- !u!114 &1433037333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: CPU Air Cooler & Heatsink
+  category: Cooler
+  whatItDoes: Draws heat away from the CPU integrated heat spreader via thermal paste, copper heatpipes, and aluminum fins dissipated by a fan.
+  compatibilityInfo: Requires matching socket mounting brackets (AM4/AM5/LGA1700), sufficient case cooler height clearance, and RAM height clearance.
+  voiceClip: {fileID: 8300000, guid: 5b6ef2030bc058c449ae830b56fe1138, type: 3}
+--- !u!65 &1433037334
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429219}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.09267827, y: 0.05061807, z: 0.09267828}
+  m_Center: {x: 0.0006443522, y: 0.004855016, z: 0.0005290843}
+--- !u!65 &1447092169
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429218}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.4819299, y: 0.80683, z: 1.1895272}
+  m_Center: {x: -0.08029603, y: -0.05283242, z: 0.015489816}
+--- !u!114 &1477855332
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429235}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8d42985d81f2b145b68420e269b9f21, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Knowledge.KnowledgePartData
+  partName: Central Processing Unit (CPU)
+  category: CPU
+  whatItDoes: Executes operating system instructions, game logic, physics calculations, and multi-threaded workloads across high-speed processor cores.
+  compatibilityInfo: Must match the motherboard CPU socket (e.g., LGA 1151 / LGA 1700 / AM4 / AM5) and chipset BIOS support, paired with an adequate CPU cooler.
+  voiceClip: {fileID: 8300000, guid: 929b210cdb9634347a64731c580df280, type: 3}
+--- !u!65 &1477855337
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429235}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.35478017, y: 0.46999285, z: 0.041377004}
+  m_Center: {x: 0.08120956, y: -0.04368555, z: -0.0034599004}
+--- !u!64 &1508672562
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429232}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -556350318673782305, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+--- !u!1 &1597558026
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1597558028}
+  - component: {fileID: 1597558027}
+  - component: {fileID: 1597558029}
+  m_Layer: 0
+  m_Name: Studio_FillLight
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!108 &1597558027
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597558026}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 1
+  m_Color: {r: 0.78, g: 0.88, b: 1, a: 1}
+  m_Intensity: 1.3
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1597558028
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597558026}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.082827866, y: -0.90197986, z: 0.19996415, w: 0.3736123}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1597558029
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1597558026}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!64 &1699483536
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1328429227}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -5296880094670195015, guid: 104874e4220d49e45b33d9578a54f5d6, type: 3}
+--- !u!1 &2144726332
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2144726333}
+  m_Layer: 0
+  m_Name: Blender_PC_Root
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2144726333
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2144726332}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1328429217}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1660057539 &9223372036854775807
+SceneRoots:
+  m_ObjectHideFlags: 0
+  m_Roots:
+  - {fileID: 474248429}
+  - {fileID: 742245080}
+  - {fileID: 2144726333}
+  - {fileID: 1597558028}
+  - {fileID: 144219523}
+  - {fileID: 859487081}
