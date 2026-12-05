@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4796341007447939302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2074397070606855303}
+  - component: {fileID: 7405768774470021792}
+  - component: {fileID: 5982635518300032125}
+  - component: {fileID: 3055689278706071787}
+  m_Layer: 0
+  m_Name: ASUS ROG STRIX B550-A GAMING
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2074397070606855303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4796341007447939302}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &7405768774470021792
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4796341007447939302}
+  m_Mesh: {fileID: 4300000, guid: faedccb75a966164bbbeb5ca4b329eae, type: 2}
+--- !u!23 &5982635518300032125
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4796341007447939302}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 1173222626645171201, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 5211912223082619409, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 3230071231789149466, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -7566453426230859391, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 5918152545342773229, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -5499919585650823930, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -1428097830974288622, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 6667790614807738074, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 2211286512213792579, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 2199874367341017215, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 308573024159689553, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 7865665680758570571, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 5011970119268519286, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -7464803718155199072, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 296969418481081670, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -6020622301216998296, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -5332234427994369976, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -3373106685188797713, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 2021058372623451740, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 3051342694593324929, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 7369515851143796353, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -324887382246223499, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 7141095220540604137, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 8583521618242916029, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &3055689278706071787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4796341007447939302}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7d1cef8df2c564aaa32c1d000550e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Building.PartTransformOffset
+  positionOffset: {x: -0.003770791, y: 0.009686857, z: 0.016184084}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}

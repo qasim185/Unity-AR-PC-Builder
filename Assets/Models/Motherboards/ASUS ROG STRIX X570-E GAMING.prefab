@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8567519285630599328
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6866233005868109928}
+  - component: {fileID: 7089616541946096450}
+  - component: {fileID: 2964199060638540171}
+  - component: {fileID: 5582020045221545855}
+  m_Layer: 0
+  m_Name: ASUS ROG STRIX X570-E GAMING
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6866233005868109928
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8567519285630599328}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &7089616541946096450
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8567519285630599328}
+  m_Mesh: {fileID: 4300000, guid: 6021e27cb12e81a4a8ac3bfa1166b224, type: 2}
+--- !u!23 &2964199060638540171
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8567519285630599328}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: -8357093018757870084, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 80155146406879623, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 8559967733489485730, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -9035253883829078849, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -3440968278932136657, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 374069110590155228, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -3701582266877606513, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -4906659131696564603, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 530115422232141767, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -3595631622339796507, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -6006472897524243677, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 777589124873871887, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 2241733422741512962, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: 4348017617938282050, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -3289519455717510304, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  - {fileID: -2789561209245212318, guid: 925740d4d6c09454b9a8eedd2fa87c61, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &5582020045221545855
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8567519285630599328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f7d1cef8df2c564aaa32c1d000550e9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Building.PartTransformOffset
+  positionOffset: {x: -0.00085864216, y: 0.014937609, z: 0.041730642}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}
