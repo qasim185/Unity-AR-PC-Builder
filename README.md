@@ -7,23 +7,152 @@
 
 An interactive **3D & Augmented Reality PC Building Simulator and Hardware Explorer** built with **Unity 6 (URP)**, **AR Foundation + Google ARCore**, and **native on-device Google MediaPipe 21-Joint Hand Tracking**.
 
-Users can assemble a custom gaming PC part-by-part with real socket/power/thermal compatibility checks, place their build onto a real physical floor or desk in **6-DoF AR**, and explore internal PC hardware in **Knowledge View** with voice-guided explanations and mid-air hand gestures.
+Users can assemble a custom gaming PC part-by-part with real socket/power/thermal compatibility checks, place their build onto a real physical floor or desk in **6-DoF AR**, and explore internal PC hardware in **Knowledge View** with voice-guided explanations, glowing holographic callouts, and mid-air hand gestures.
 
 ---
 
-## Screenshots
+## Screenshots Gallery
 
-### Scene 1 — Interactive 3D PC Builder & Component Catalog
-![Interactive PC Builder UI](docs/screenshots/scene1_interactive_build.png)
+### Scene 1 — Interactive 3D PC Builder (`ExportsScene1.unity`)
 
-### Scene 1 — Open-Chassis 3D Workbench View
-![3D Workbench View](docs/screenshots/scene1_workbench_3d.png)
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/scene1_interactive_build.png" alt="Interactive PC Builder GPU Catalog & Staging Bar" />
+      <p align="center"><b>Interactive Build UI</b> — Custom hardware icons, GPU catalog, Build Summary HUD & Staging Controls</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/scene1_cpu_compatibility.png" alt="Live AM4 Socket Compatibility Filter" />
+      <p align="center"><b>Live Socket Compatibility</b> — Auto-filters AM4 CPUs (Ryzen 5 5600X) to match MSI B450 TOMAHAWK MAX</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/scene1_workbench_3d.png" alt="3D Open Chassis Workbench View" />
+      <p align="center"><b>3D Workbench Studio View</b> — Open tempered-glass mid-tower chassis with installed hardware</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/scene1_interior_closeup.png" alt="Macro Interior Closeup" />
+      <p align="center"><b>Interior Hardware Close-Up</b> — MSI B450 TOMAHAWK MAX PCB, AM4 socket & GeForce RTX GPU</p>
+    </td>
+  </tr>
+</table>
 
-### Scene 2 — 3D Knowledge View (Full System Overview & AR/Voice HUD)
-![Knowledge View Overview](docs/screenshots/scene2_knowledge_view.png)
+### Scene 2 — 3D Knowledge View & Hardware Inspector (`KnowledgeViewScene.unity`)
 
-### Scene 2 — Exploded Hardware & Chassis Inspection
-![Knowledge View Hardware Close-up](docs/screenshots/scene2_pc_closeup.png)
+<table>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/scene2_part_inspector.png" alt="Knowledge View Part Inspector & Callout Line" />
+      <p align="center"><b>Holographic Part Inspector</b> — Dynamic cyan callout line, info popup & neural voice guide on MSI B450</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/scene2_hardware_gallery.png" alt="Exploded 9-Part Hardware Showcase" />
+      <p align="center"><b>Exploded Hardware Lineup</b> — PSU, RGB Fan, GPU, HDD, Intel CPU, Cooler, RAM, Motherboard & NVMe SSD</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="docs/screenshots/scene2_pc_closeup.png" alt="Full Gaming PC & Triple-Fan Interior" />
+      <p align="center"><b>Full Gaming PC Showcase</b> — Open side panel, triple front fans, tower cooler, GPU & internal SSD</p>
+    </td>
+    <td width="50%">
+      <img src="docs/screenshots/scene2_knowledge_view.png" alt="Knowledge View Full Overview & AR/Voice HUD" />
+      <p align="center"><b>Knowledge View Studio HUD</b> — One-tap AR Mode, Neural Voice Guide & Camera Reset controls</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## System Architecture Overview
+
+> For deep-dive sequence diagrams, class responsibilities, and ARCore stabilization engineering notes, see **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
+
+```mermaid
+flowchart TB
+    subgraph UI["Presentation & Responsive UI Layer"]
+        PSU["PartSelectionUI<br/>(Catalog, Socket Filter, Part Cards)"]
+        MUS["MobileUIScaler<br/>(720p Scaling, Safe Area, 3x3 Grid, Drawer)"]
+        HUD["BuildSummaryUI & SystemControlsBarUI"]
+        KPI["KnowledgePartInspector<br/>(3D Callout Line & Info Card)"]
+        SKEL["ARHandTrackingController HUD<br/>(21-Joint Holographic Skeleton)"]
+    end
+
+    subgraph CORE["Simulation, Compatibility & Hardware Layer"]
+        UPI["UnifiedPointerInput (Touch + Mouse)"]
+        CE["CompatibilityEngine (Socket / RAM / Form Factor)"]
+        PSC["PartStagingController & MountSlot"]
+        INT["CableManager · ThermalPasteManager<br/>PCPowerController · VirtualMonitorBIOS"]
+        VA["WindowsVoiceAssistant (Neural MP3 Guide)"]
+    end
+
+    subgraph AR["AR Foundation 6.6 + Google ARCore (6-DoF)"]
+        S1AR["InteractiveBuildARModeController (Scene 1)"]
+        S2AR["KnowledgeARModeController (Scene 2)<br/>(Fixed Focus · ARAnchor · Occlusion Drift Guard)"]
+        ARF["ARSession · XROrigin · ARCameraManager<br/>ARPlaneManager · ARRaycastManager · ARAnchorManager"]
+    end
+
+    subgraph MP["Native Google MediaPipe 21-Joint Hand Tracking"]
+        JNI["ARHandTrackingController.cs<br/>(384x288 RGBA32 · One-Euro · Pre-Pinch Lock)"]
+        JAVA["MediaPipeHandBridge.java<br/>(MediaPipeHands.androidlib · Direct ByteBuffer)"]
+        TASK["tasks-vision 0.10.26 + hand_landmarker.task<br/>(XNNPACK CPU Background Worker)"]
+        PY["Tools/ar_hand_tracking_mediapipe.py<br/>(Optional PC/Editor UDP 50555 Bridge)"]
+    end
+
+    PSU --> CE --> PSC --> INT
+    MUS -.adapts.-> PSU
+    MUS -.adapts.-> HUD
+    UPI --> PSC
+    UPI --> KPI
+    UPI --> S1AR
+    UPI --> S2AR
+    KPI --> VA
+    S1AR --> ARF
+    S2AR --> ARF
+    ARF --> JNI
+    JNI <-->|Android JNI| JAVA
+    JAVA <--> TASK
+    PY -.UDP JSON.-> JNI
+    JNI --> SKEL
+    JNI --> KPI
+    JNI --> S2AR
+```
+
+---
+
+## End-to-End Application Workflows
+
+### Workflow 1 — Interactive PC Assembly & Safety Interlocks (Scene 1)
+
+```mermaid
+flowchart LR
+    S1["Select Category<br/>& Part"] --> S2["Socket Compatibility<br/>Filter (AM4/AM5/LGA)"]
+    S2 --> S3["Stage 3D Part &<br/>Align / Rotate / Nudge"]
+    S3 --> S4{"PC Powered<br/>OFF?"}
+    S4 -->|No| B1["Locked!<br/>Power OFF first"]
+    S4 -->|Yes| S5["Snap to MountSlot<br/>(VFX + SFX)"]
+    S5 --> S6["Apply Thermal Paste<br/>& Install CPU Cooler"]
+    S6 --> S7["Connect PSU Cables<br/>(24-Pin · EPS · PCIe)"]
+    S7 --> S8{"Boot Safety<br/>Interlock"}
+    S8 -->|Missing Cables /<br/>No Cooler| B2["Boot Blocked /<br/>Thermal Guard"]
+    S8 -->|Valid Build| S9["Power ON!<br/>Fans · RGB · BIOS Monitor"]
+```
+
+### Workflow 2 — AR Floor Placement & MediaPipe 21-Joint Hand Tracking (Scene 2 AR)
+
+```mermaid
+flowchart LR
+    A1["Enter AR Mode<br/>(Fixed Focus ON)"] --> A2["Scan Real Floor<br/>(Hollow Cyan Reticle)"]
+    A2 --> A3["Tap / Pinch Floor<br/>Lock Native ARAnchor<br/>& Freeze Plane Updates"]
+    A3 --> A4["ARCore CPU Frame<br/>(384x288 RGBA32)"]
+    A4 --> A5["MediaPipeHandBridge.java<br/>Auto-Rotate Upright +<br/>HandLandmarker (21 Joints)"]
+    A5 --> A6["21-Joint Smoothing +<br/>One-Euro Filter +<br/>Pre-Pinch Aim Lock"]
+    A6 --> G1["Pinch Tap / 0.85s Dwell<br/>Inspect 3D Part + Voice"]
+    A6 --> G2["Pinch + Drag L/R<br/>Spin Placed PC"]
+    A6 --> G3["2 Hands Spread / Close<br/>Zoom / Scale PC"]
+    A6 -.Hand Occluding Lens.-> A7["Freeze Anchor Drift<br/>(Zero AR Wobble)"]
+```
 
 ---
 
@@ -46,7 +175,7 @@ Users can assemble a custom gaming PC part-by-part with real socket/power/therma
 - **6-DoF AR Floor Placement (`KnowledgeARModeController.cs`):** Strips studio floor geometry cleanly, scans real horizontal floors with a minimal cyan ring reticle, anchors the PC with a native `ARAnchor`, and locks fixed camera focus (`autoFocusRequested = false`) + occlusion drift guard so AR tracking stays rock-steady even when hands enter the camera view.
 
 ### 3. Native Google MediaPipe 21-Joint AR Hand Tracking (Scene 2 AR Mode)
-- **Zero Python Server Required on Android:** Runs Google's official **`com.google.mediapipe:tasks-vision:0.10.26`** (`HandLandmarker`, `RunningMode.VIDEO`, XNNPACK CPU delegate) natively inside the APK via a custom Unity 6 `.androidlib` plugin (`Assets/Plugins/Android/MediaPipeHands.androidlib/`) and bundled `hand_landmarker.task` (`hand_detector.tflite` + `hand_landmarks_detector.tflite`).
+- **Zero Python Server Required on Android:** Runs Google's official **`com.google.mediapipe:tasks-vision:0.10.26`** (`HandLandmarker`, `RunningMode.VIDEO`, XNNPACK CPU delegate) natively inside the APK via `Assets/Plugins/Android/MediaPipeHands.androidlib/` and bundled `hand_landmarker.task` loaded via Direct `ByteBuffer`.
 - **Live 21-Joint Holographic Skeleton Overlay:** Draws real-time glowing cyan bones, joints, fingertip aiming cursor, and gold thumb-index pinch beam aligned pixel-for-pixel over the user's real hands on the AR camera feed (with aspect-fill center-crop compensation for Portrait & Landscape).
 - **Precision Skeletal Gesture Engine (`ARHandTrackingController.cs`):**
   - **21-joint temporal smoothing** + **adaptive One-Euro cursor filter**
@@ -110,7 +239,9 @@ Unity_PC_Builder/
 ├── ProjectSettings/                      # Input System, XR Plug-in Management, Android ARM64 settings
 ├── Tools/
 │   └── ar_hand_tracking_mediapipe.py     # Optional Windows PC / Unity Editor MediaPipe 21-joint UDP bridge
-└── docs/screenshots/                     # Live Unity captures used in this README
+└── docs/
+    ├── ARCHITECTURE.md                   # Detailed architecture overview, sequence diagrams & module map
+    └── screenshots/                      # Live HD Unity captures displayed in this README
 ```
 
 ---
